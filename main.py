@@ -15,7 +15,7 @@ HOROSCOPE_LINE = (
     "just fixed."
 )
 
-MAX_ENTRY_CHARS = 159
+MAX_ENTRY_CHARS = 159  # RULES.txt gate for this bounty: 1 to 159 chars.
 
 
 def build_entry() -> str:
